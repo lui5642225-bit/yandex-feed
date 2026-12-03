@@ -652,85 +652,73 @@ Sky Sputnik расположен рядом с Живописной бухтой
         <param name="Общая площадь">46.5 м²</param>
         <param name="Адрес">Ильинское ш., 1</param>
       </offer>
-      <offer id="146984173" available="true">
-        <name>7-к квартира, 189.4 м², Покровское-Жуково д.</name>
-        <price>21000000</price>
+      <offer id="146762830" available="true">
+        <name>2-к квартира, 53.6 м², Красногорск г.</name>
+        <price>16300000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <url>https://yandex.ru</url>
-        <picture>https://files-p.topnlab.ru/7030c4fe2d80e72635d3b6636879485136ec9439d341e1fdca09b7639a0ad2df</picture>
-        <picture>https://files-p.topnlab.ru/e304aa00adfd10d5da708e80864063e723a3972c305dd5167fca78a76aba747b</picture>
-        <picture>https://files-p.topnlab.ru/80890c99cffc21e478dd6a538de115345c0fba199b79bfbe0753614f4fb10124</picture>
-        <picture>https://files-p.topnlab.ru/01fc0257f471b2f01cd599c5df607742f48260d1ea680ea3ce5bd4bb1af77c88</picture>
-        <picture>https://files-p.topnlab.ru/a6f4a35fec0f25de2d931b224868869cd422e60faba8b94c0c4f0b8cc854d544</picture>
-        <picture>https://files-p.topnlab.ru/6a5c6d858fd1046c3ce05e4305c5e941039d3625d3b87bac564dfb45a1b44e08</picture>
-        <picture>https://files-p.topnlab.ru/d8b6fd1ad2e3b47cb4a1add3b70e3d4c503e8791f39f6386f7311db54d8ce006</picture>
-        <picture>https://files-p.topnlab.ru/8edbf9909a59f0eada74419cb747d070a5bd3f50ef24442b6573d7756f3f1077</picture>
-        <picture>https://files-p.topnlab.ru/f12cb71d51b29b07c308800b4399ed511a14a93d7a4e98b24d143f0b253aa0b3</picture>
-        <picture>https://files-p.topnlab.ru/ffec447054d436dd5d5cc79d67486b68af2b14caf9e16312a65c1751ba49864a</picture>
-        <picture>https://files-p.topnlab.ru/91789a44a445d54e176e4e2605e5fa2aabd0c78dbf8b65569809fc2eb29ede2e</picture>
-        <picture>https://files-p.topnlab.ru/8ff7516e5feec3787a963185cb101774caa63d3656b2d44597bbc682b27be1e6</picture>
-        <picture>https://files-p.topnlab.ru/b1a6783d086fcfd5ce4ccaac6e3e2dc6a8a6a3af55c3ea16c522dd57261e5c74</picture>
-        <picture>https://files-p.topnlab.ru/ca238b8e9eab7b90f00e22d79413c2fe48f2fc28423dafc34cad8a5d12833404</picture>
-        <picture>https://files-p.topnlab.ru/09242488cdc54217d4db0299c0b635ecef0164a0e6d7e4fbac171f8c470f7291</picture>
-        <picture>https://files-p.topnlab.ru/f331f3f80038777dd69f725b4a3de223b2c27c554d83e7549540e888bb4cff60</picture>
-        <picture>https://files-p.topnlab.ru/57e508ba46ee680836ea434b64307463b6be2b2d4eb152de1bd427f7d14209b6</picture>
-        <picture>https://files-p.topnlab.ru/6a10f944aa44cb927a888707258405ce6caacc09ac51b3b4d117df75b1647ffa</picture>
-        <picture>https://files-p.topnlab.ru/afc4884e6f0e6204159343bb8c42e0c50772808b56a87bd941913fa88451b3ce</picture>
-        <picture>https://files-p.topnlab.ru/334be405b6c9084032b13c19ec5e3a9b796494885676f3ba024921fd4e591b54</picture>
-        <picture>https://files-p.topnlab.ru/9c0b7466410b67cbfee5d3488c337b088912bae4d24472ec6369fa4a4968d4a4</picture>
-        <picture>https://files-p.topnlab.ru/315d7f474976ae96b9e5e79f6b8cbdf393de48271e1dd6706626e1fc2583ab71</picture>
-        <picture>https://files-p.topnlab.ru/37a9e06b5fcc6042ca374a22f3192b4659b8ee3c4af4e62e2419f304bcfefb1f</picture>
-        <picture>https://files-p.topnlab.ru/3ba84a771f7fbc751ee16d7aa6d2369dd1b985e1df4bb253b0abed2c98c0a941</picture>
-        <picture>https://files-p.topnlab.ru/4b59dcfc2344e851a05b59b3037750262d1ffe3249b73f77048ed9a612b906ec</picture>
-        <picture>https://files-p.topnlab.ru/13d11a7dac4ac94a9e7021181072272d4a717998a9c3243a2694d75b4811dbda</picture>
-        <picture>https://files-p.topnlab.ru/9ed02a8380ad385df39a925295148207a8cc01e8cc26b2a7926865a8a5abb77e</picture>
-        <picture>https://files-p.topnlab.ru/8bb41c21aa3fcc4308899661fa5651786ec76f7a837185c26b5240071975eed8</picture>
-        <picture>https://files-p.topnlab.ru/6645dda94f6fb7b745c2155c90bdf1e4a9a45c45d11c37aed499fb2f033c008d</picture>
-        <picture>https://files-p.topnlab.ru/7c62dd757ada42c7af31cc86e377233ccc81859dd7ebf9ac61960cff6b4462b5</picture>
-        <picture>https://files-p.topnlab.ru/ade87dd046a014393b0d402774c569f01fa66950822018e2d3a4229cbb24db8f</picture>
-        <picture>https://files-p.topnlab.ru/0b5822174c29423e1f0afb75a5350c294855e9fb18fb790669f7f639467d97af</picture>
-        <picture>https://files-p.topnlab.ru/b04cd21222aca5ea4dbce8ca6709d42d4ad623f75f2b98e7edcbfe86825094b1</picture>
-        <picture>https://files-p.topnlab.ru/fd1c678431f986b04c9c1e0f7e086255c5ce0ddc80bf13101de4f93ceb4f62f6</picture>
-        <picture>https://files-p.topnlab.ru/2adb5e60060a66f36fb4b4c8a636d22642bec53db5431aa67a4a93827afd9da3</picture>
-        <picture>https://files-p.topnlab.ru/55b028d14f0a52fb4076c63708bd99a52caa38631ca0bc94bef8ef33c099966d</picture>
-        <picture>https://files-p.topnlab.ru/c0eb8280201fb77f54eee8dcea98307220daafe61afc0c1ab15c723d7fa42a40</picture>
-        <picture>https://files-p.topnlab.ru/88223405f35c6d7aca56504de8a581c8c74034e2bac26b23bc8585989ef365ba</picture>
-        <picture>https://files-p.topnlab.ru/95b76b123b43c9e12e151f73613246f4af879b7b8ab4def91e7f0883ba258174</picture>
-        <picture>https://files-p.topnlab.ru/7f9664b623a1a81ca39baad3df7bd36efeddd235ac7edea3d3d23724d4daf5c7</picture>
-        <picture>https://files-p.topnlab.ru/e334640b74db80f3d49ab5d5174c56920eaa5d38aa3724eff710be4aa0b67f79</picture>
-        <picture>https://files-p.topnlab.ru/66e0aa1854e619d96386ccabbdb49eaaef1167a8a0db7a7ecf0dbaceeaae6b59</picture>
-        <picture>https://files-p.topnlab.ru/2416f6a81ec459c0c8b44fe9e47e46985ece744553737345cce93ef70d2fabe4</picture>
-        <picture>https://files-p.topnlab.ru/21fbdbe2338edb2adc3764622eebc6fb4f2edc4fb4199aa74629bc6b7cba9a18</picture>
-        <picture>https://files-p.topnlab.ru/c791a35aab2c352d235d673747af16e61e05f167c5a48a6064af7892ba6e9451</picture>
-        <picture>https://files-p.topnlab.ru/9efb753be75d31a40c0d9e4068f131acbf4a2d2f3730ce6b1861d63fe583fc84</picture>
-        <picture>https://files-p.topnlab.ru/6fad148d57759a86f51f4180fa56759ba704ff191525707a40fbe7e784d8e356</picture>
-        <picture>https://files-p.topnlab.ru/6375cb5816ee683d51db24eca95af0caa06bdcae701ce42c29404f4b6c628ed4</picture>
-        <picture>https://files-p.topnlab.ru/2969739aa73ac103065d03248b791a718537453d67cad1396412ad7c269d0c6b</picture>
-        <picture>https://files-p.topnlab.ru/34982e2ad6171329e21c44901a7f9be576ab1b2674503556b8d72478f5db532f</picture>
-        <description>. Представляем вашему вниманию уникальный дом для счастливой жизни большой семьи!&lt;br /&gt;
+        <picture>https://files-p.topnlab.ru/5678aaa9e800c6ec7d28598c7b31aa40985590ca1662b63eb9780c2f044afc05</picture>
+        <picture>https://files-p.topnlab.ru/0a417ee07a9edc930446aaff72404e2de2dbdf1727a987cd1a139b2137018157</picture>
+        <picture>https://files-p.topnlab.ru/10095651be433419c8eaa89c620e2724c4234237ea2cd5a1d61422ba019eba76</picture>
+        <picture>https://files-p.topnlab.ru/65ca6d2a0bd3f57f8eed7e5503aa591548015ddf4d5586184ec1834fdda92fdd</picture>
+        <picture>https://files-p.topnlab.ru/137876bd3fa1ce5f67db8f753329272eb65cadea7df80fb3291ebdc7f82e2555</picture>
+        <picture>https://files-p.topnlab.ru/5d9b9ba56390358e4a9efc7e9202c13f39b5fd769256e24d78675959f67a0c30</picture>
+        <picture>https://files-p.topnlab.ru/ba22570b6631c2083c73b0bd6f639ce94dc9ead1919cccd9d4cafbbef7a8edcd</picture>
+        <picture>https://files-p.topnlab.ru/dcfa8dfeca89a2ae5cbfd2a3c64714affeb942962ef208113e8ab985a5ad91a0</picture>
+        <picture>https://files-p.topnlab.ru/65468f22770059b065781bf38e26ae0a9838c2c79a8b1eb7ab90d6c482dbcf12</picture>
+        <picture>https://files-p.topnlab.ru/b94fc91dc8b8ffca031252363728c611e902e6bb20ba1327f46c34b39d1a87fc</picture>
+        <picture>https://files-p.topnlab.ru/9b75d755998d472e3d85da204694398cc0cf8042de4ac0a456089e0af659e387</picture>
+        <picture>https://files-p.topnlab.ru/1e421a983e3e03bcdda443c1918b6e265ac047a6714fc36671aa20b181714eb3</picture>
+        <picture>https://files-p.topnlab.ru/fa1cf63cc1174425b21300ffe51f6151a5f5c3ed9ef144d4925fbfc546fe695b</picture>
+        <picture>https://files-p.topnlab.ru/63294221050eab218eeafa8eacf9b889426a7b09f202ca01deefea239e2af638</picture>
+        <picture>https://files-p.topnlab.ru/1214f7eddde156ad203e08b90a24345578d841cfc8879c9df3cf28c7413f1e2c</picture>
+        <picture>https://files-p.topnlab.ru/d47a1060fd0e65ce1ced2b2aee4c59c57824e30a6d8ff7c72a48fbbbe3dfc2b3</picture>
+        <picture>https://files-p.topnlab.ru/0e59bfbf493880ab192236dd082637b24ddde8001ad905af30aec6b3f6206197</picture>
+        <picture>https://files-p.topnlab.ru/ac50fcf1520968ee5e197d72c0abe71548e10cf430f36b453adc0248de41d953</picture>
+        <picture>https://files-p.topnlab.ru/970aa0f5e222d9f5e9469df914e664cfe9183426a301d46fed7d3bc13357038c</picture>
+        <picture>https://files-p.topnlab.ru/c95193ef154c6310c6a45fec5c851c34ce76ab53b74cf35590317d46ada19b63</picture>
+        <picture>https://files-p.topnlab.ru/82c4639160a2e8dc2d472abd4ac311aa86d6014f63e569b9d40d9eb98737dabe</picture>
+        <picture>https://files-p.topnlab.ru/c9df16d2001ec7c57d2d062f7604792073d6b32970e9935284bbca905bf73aa2</picture>
+        <picture>https://files-p.topnlab.ru/a67b03f88b25f62efb44d78d6e6a0ad4a50b12eaf87227dc7adb898d9922df09</picture>
+        <picture>https://files-p.topnlab.ru/2c1807f903a25ca1043bc48838dd5656b8f0696fc44df80d506e0c306d55422b</picture>
+        <picture>https://files-p.topnlab.ru/e34140d91617e6cda43a4305e2de5031ffffb3bf0d508b1f7f113a5b21cbaaa4</picture>
+        <picture>https://files-p.topnlab.ru/4696bfd244bd78f79afa95008337f8a4fde4d4b57f1446a3f9728bd937b73a51</picture>
+        <picture>https://files-p.topnlab.ru/82e8c256bfb95075c9ef0400452bc821868eb4efece3f3420d5c295cc9ff8cee</picture>
+        <picture>https://files-p.topnlab.ru/8a057ac41f9f76f020d8c5b95576d8df9ffd88cf7b767b7bf0bdf97d775c656a</picture>
+        <picture>https://files-p.topnlab.ru/ba2ea20d476afc165104b70e1e3739871f20b5763e9d9f483f4b14607be8cf89</picture>
+        <picture>https://files-p.topnlab.ru/670e1e5f1416387e4bbbb5772c4c9cecc1ef3d24c78834b5492e3dfce494df76</picture>
+        <picture>https://files-p.topnlab.ru/2a92f1379ca9837cc19398b8d79c5568a6b73fb8d9a46c1f7f362d0d0a63971c</picture>
+        <picture>https://files-p.topnlab.ru/3257652cb579d1ced393348fb4ff8c799510559d2f577967c10aeb4a363a88c1</picture>
+        <picture>https://files-p.topnlab.ru/6e9fb81d2ab057472ec3a9e43d292ed885134dbb3b23ac26e95b555eb321e2c5</picture>
+        <picture>https://files-p.topnlab.ru/f9f7efb136ff2898e7a465f166e3377a39ec7890f11e3f0b666673e521f7b1b8</picture>
+        <picture>https://files-p.topnlab.ru/f15b09094fad483784129f39d230b08613f59b8f00a1057c4ee4542eaac17395</picture>
+        <picture>https://files-p.topnlab.ru/1139e6976425a700d78547dacbc24fb1a0a34f6523ff7aacb9a607c61d2d2195</picture>
+        <picture>https://files-p.topnlab.ru/46cb8844a783f7bb3d0b27bf0a5bac625ac72c5aecf70e4437cde340321aa038</picture>
+        <picture>https://files-p.topnlab.ru/d10cc72b75a02c18b319c6531976564a7e97b2fef0493384089c79f83f14598b</picture>
+        <picture>https://files-p.topnlab.ru/352b9194ddd41385d0dacfd9cba11f1c7053ffbc789de9b08175f3c10d40cc00</picture>
+        <description>Заводская ул., 18, к 3. Ваша идеальная двухкомнатная квартира ждет вас в Красногорске!&lt;br /&gt;
 &lt;br /&gt;
-Этот просторный дом, выполненный из бруса и облицованный кирпичом, создан для комфортного круглогодичного проживания. Между стенами и облицовкой засыпан слой керамзита, что гарантирует тепло даже в самые сильные морозы.&lt;br /&gt;
+Откройте для себя комфорт и уют в современной двухкомнатной квартире. Это идеальное место для семей с 1-2 детьми, ценящих удобство, качество и развитую инфраструктуру.&lt;br /&gt;
 &lt;br /&gt;
-В доме:&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Четыре уютные спальни: одна на первом этаже и три на втором.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Два санузла: совмещенный с душевой кабиной на первом этаже и отдельный туалет на втором.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Отапливаемая веранда: светлое и просторное место для семейных вечеров.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Спортивная комната: на втором этаже, оборудованная под комфортный рабочий офис.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Вся необходимая бытовая техника: стиральная и сушильная машины, посудомоечная машина, двухдверный холодильник с винной зоной, центральный (встроенный) пылесос. Вся мебель и техника остаются новым владельцам!&lt;/li&gt;&lt;/ul&gt;&lt;br /&gt;
+Преимущества вашей новой квартиры:&lt;br /&gt;
+&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Тепло и комфорт: Квартира имеет угловую планировку, но при этом она невероятно теплая благодаря современным технологиям строительства нового дома. Это особенно важно для семей с детьми!&lt;/li&gt; &lt;br /&gt;
+&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Готова к проживанию: Заезжайте сразу после сделки! Новым собственникам остается вся мебель и бытовая техника, что существенно сэкономит ваше время и бюджет на переезд.&lt;/li&gt; &lt;br /&gt;
+&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Надежный дом: Квартира расположена в новом доме, построенном по современным технологиям, что гарантирует высокий уровень комфорта и долговечности.&lt;/li&gt;&lt;/ul&gt;&lt;br /&gt;
 &lt;br /&gt;
-Цокольный этаж — функциональное пространство:&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Две мастерские: слесарная и столярная, со всем оборудованием и материалами, которые остаются новым собственникам.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Баня: парилка, душевая и комната отдыха для полного релакса.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Постирочная зона.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Технические помещения.&lt;/li&gt;&lt;/ul&gt;&lt;br /&gt;
+Идеальное расположение для семьи:&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Развитая инфраструктура: Дом находится в старом обжитом районе, где в шаговой доступности расположены магазины, многочисленные детские сады и школы – всё, что нужно для комфортной жизни с детьми.&lt;/li&gt; &lt;br /&gt;
+&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Отличная транспортная доступность: Всего несколько минут пешком до МЦД Павшино, что обеспечивает быстрое и удобное сообщение с Москвой, будь то работа или досуг.&lt;/li&gt;&lt;/ul&gt;&lt;br /&gt;
 &lt;br /&gt;
-Участок и природа: Дом расположен на живописном берегу небольшой речки Вельга. Участок правильной формы, на пологом склоне, что придает ему особый шарм и обеспечивает естественный отвод талых и дождевых вод. Вас порадуют многолетние декоративные растения, а также плодоносящие деревья и кустарники, дающие обильный урожай.&lt;br /&gt;
+Полная юридическая чистота и безопасность сделки:&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Право собственности зарегистрировано в июле 2021 года на основании договора участия в долевом строительстве.&lt;/li&gt; &lt;br /&gt;
+&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Квартира без обременений, без детских долей, 2 взрослых собственника – это гарантирует максимально простую и быструю сделку.&lt;/li&gt; &lt;br /&gt;
+&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Свободная продажа.&lt;/li&gt; &lt;br /&gt;
+&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Гарантия юридической чистоты сделки от федерального агентства недвижимости – ваше спокойствие превыше всего!&lt;/li&gt;&lt;/ul&gt;&lt;br /&gt;
 &lt;br /&gt;
-Техническое оснащение:&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Гараж: просторный, на два машиноместа, с обустроенной смотровой ямой и погребом.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Отопление: магистральный газ, газовый котел. Есть резервная электрическая система отопления.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Водоснабжение: колодец (9 колец) с системой осмос-очистки воды.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Электричество: 15 кВт.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;</description>
-        <param name="Общая площадь">189.4 м²</param>
+Не упустите шанс приобрести прекрасную квартиру в динамично развивающемся районе, где есть всё для комфортной и счастливой жизни вашей семьи!&lt;br /&gt;
+&lt;br /&gt;
+Звоните и записывайтесь на просмотр уже сегодня – возможно, это именно то, что вы искали!</description>
+        <param name="Общая площадь">53.6 м²</param>
+        <param name="Адрес">Заводская ул., 18, к 3</param>
       </offer>
       <offer id="150422662" available="true">
         <name>2-к квартира, 44.8 м², Красногорск г.</name>
@@ -827,7 +815,7 @@ Sky Sputnik расположен рядом с Живописной бухтой
       </offer>
       <offer id="150863419" available="true">
         <name>2-к квартира, 40.6 м², Красногорск г.</name>
-        <price>10700000</price>
+        <price>9900000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <url>https://yandex.ru</url>
@@ -1027,74 +1015,6 @@ Sky Sputnik расположен рядом с Живописной бухтой
 Инвестируйте с умом – три стратегии успеха:&lt;ol&gt;&lt;li data-list="ordered"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Перепродажа (Флиппинг): Приобретите объект для быстрой и выгодной перепродажи с минимальными вложениями в маркетин</description>
         <param name="Общая площадь">3.5 м²</param>
         <param name="Адрес">Центральный проезд, 3</param>
-      </offer>
-      <offer id="146762830" available="true">
-        <name>2-к квартира, 53.6 м², Красногорск г.</name>
-        <price>16500000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <url>https://yandex.ru</url>
-        <picture>https://files-p.topnlab.ru/5678aaa9e800c6ec7d28598c7b31aa40985590ca1662b63eb9780c2f044afc05</picture>
-        <picture>https://files-p.topnlab.ru/0a417ee07a9edc930446aaff72404e2de2dbdf1727a987cd1a139b2137018157</picture>
-        <picture>https://files-p.topnlab.ru/10095651be433419c8eaa89c620e2724c4234237ea2cd5a1d61422ba019eba76</picture>
-        <picture>https://files-p.topnlab.ru/65ca6d2a0bd3f57f8eed7e5503aa591548015ddf4d5586184ec1834fdda92fdd</picture>
-        <picture>https://files-p.topnlab.ru/137876bd3fa1ce5f67db8f753329272eb65cadea7df80fb3291ebdc7f82e2555</picture>
-        <picture>https://files-p.topnlab.ru/5d9b9ba56390358e4a9efc7e9202c13f39b5fd769256e24d78675959f67a0c30</picture>
-        <picture>https://files-p.topnlab.ru/ba22570b6631c2083c73b0bd6f639ce94dc9ead1919cccd9d4cafbbef7a8edcd</picture>
-        <picture>https://files-p.topnlab.ru/dcfa8dfeca89a2ae5cbfd2a3c64714affeb942962ef208113e8ab985a5ad91a0</picture>
-        <picture>https://files-p.topnlab.ru/65468f22770059b065781bf38e26ae0a9838c2c79a8b1eb7ab90d6c482dbcf12</picture>
-        <picture>https://files-p.topnlab.ru/b94fc91dc8b8ffca031252363728c611e902e6bb20ba1327f46c34b39d1a87fc</picture>
-        <picture>https://files-p.topnlab.ru/9b75d755998d472e3d85da204694398cc0cf8042de4ac0a456089e0af659e387</picture>
-        <picture>https://files-p.topnlab.ru/1e421a983e3e03bcdda443c1918b6e265ac047a6714fc36671aa20b181714eb3</picture>
-        <picture>https://files-p.topnlab.ru/fa1cf63cc1174425b21300ffe51f6151a5f5c3ed9ef144d4925fbfc546fe695b</picture>
-        <picture>https://files-p.topnlab.ru/63294221050eab218eeafa8eacf9b889426a7b09f202ca01deefea239e2af638</picture>
-        <picture>https://files-p.topnlab.ru/1214f7eddde156ad203e08b90a24345578d841cfc8879c9df3cf28c7413f1e2c</picture>
-        <picture>https://files-p.topnlab.ru/d47a1060fd0e65ce1ced2b2aee4c59c57824e30a6d8ff7c72a48fbbbe3dfc2b3</picture>
-        <picture>https://files-p.topnlab.ru/0e59bfbf493880ab192236dd082637b24ddde8001ad905af30aec6b3f6206197</picture>
-        <picture>https://files-p.topnlab.ru/ac50fcf1520968ee5e197d72c0abe71548e10cf430f36b453adc0248de41d953</picture>
-        <picture>https://files-p.topnlab.ru/970aa0f5e222d9f5e9469df914e664cfe9183426a301d46fed7d3bc13357038c</picture>
-        <picture>https://files-p.topnlab.ru/c95193ef154c6310c6a45fec5c851c34ce76ab53b74cf35590317d46ada19b63</picture>
-        <picture>https://files-p.topnlab.ru/82c4639160a2e8dc2d472abd4ac311aa86d6014f63e569b9d40d9eb98737dabe</picture>
-        <picture>https://files-p.topnlab.ru/c9df16d2001ec7c57d2d062f7604792073d6b32970e9935284bbca905bf73aa2</picture>
-        <picture>https://files-p.topnlab.ru/a67b03f88b25f62efb44d78d6e6a0ad4a50b12eaf87227dc7adb898d9922df09</picture>
-        <picture>https://files-p.topnlab.ru/2c1807f903a25ca1043bc48838dd5656b8f0696fc44df80d506e0c306d55422b</picture>
-        <picture>https://files-p.topnlab.ru/e34140d91617e6cda43a4305e2de5031ffffb3bf0d508b1f7f113a5b21cbaaa4</picture>
-        <picture>https://files-p.topnlab.ru/4696bfd244bd78f79afa95008337f8a4fde4d4b57f1446a3f9728bd937b73a51</picture>
-        <picture>https://files-p.topnlab.ru/82e8c256bfb95075c9ef0400452bc821868eb4efece3f3420d5c295cc9ff8cee</picture>
-        <picture>https://files-p.topnlab.ru/8a057ac41f9f76f020d8c5b95576d8df9ffd88cf7b767b7bf0bdf97d775c656a</picture>
-        <picture>https://files-p.topnlab.ru/ba2ea20d476afc165104b70e1e3739871f20b5763e9d9f483f4b14607be8cf89</picture>
-        <picture>https://files-p.topnlab.ru/670e1e5f1416387e4bbbb5772c4c9cecc1ef3d24c78834b5492e3dfce494df76</picture>
-        <picture>https://files-p.topnlab.ru/2a92f1379ca9837cc19398b8d79c5568a6b73fb8d9a46c1f7f362d0d0a63971c</picture>
-        <picture>https://files-p.topnlab.ru/3257652cb579d1ced393348fb4ff8c799510559d2f577967c10aeb4a363a88c1</picture>
-        <picture>https://files-p.topnlab.ru/6e9fb81d2ab057472ec3a9e43d292ed885134dbb3b23ac26e95b555eb321e2c5</picture>
-        <picture>https://files-p.topnlab.ru/f9f7efb136ff2898e7a465f166e3377a39ec7890f11e3f0b666673e521f7b1b8</picture>
-        <picture>https://files-p.topnlab.ru/f15b09094fad483784129f39d230b08613f59b8f00a1057c4ee4542eaac17395</picture>
-        <picture>https://files-p.topnlab.ru/1139e6976425a700d78547dacbc24fb1a0a34f6523ff7aacb9a607c61d2d2195</picture>
-        <picture>https://files-p.topnlab.ru/46cb8844a783f7bb3d0b27bf0a5bac625ac72c5aecf70e4437cde340321aa038</picture>
-        <picture>https://files-p.topnlab.ru/d10cc72b75a02c18b319c6531976564a7e97b2fef0493384089c79f83f14598b</picture>
-        <picture>https://files-p.topnlab.ru/352b9194ddd41385d0dacfd9cba11f1c7053ffbc789de9b08175f3c10d40cc00</picture>
-        <description>Заводская ул., 18, к 3. Ваша идеальная двухкомнатная квартира ждет вас в Красногорске!&lt;br /&gt;
-&lt;br /&gt;
-Откройте для себя комфорт и уют в современной двухкомнатной квартире. Это идеальное место для семей с 1-2 детьми, ценящих удобство, качество и развитую инфраструктуру.&lt;br /&gt;
-&lt;br /&gt;
-Преимущества вашей новой квартиры:&lt;br /&gt;
-&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Тепло и комфорт: Квартира имеет угловую планировку, но при этом она невероятно теплая благодаря современным технологиям строительства нового дома. Это особенно важно для семей с детьми!&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Готова к проживанию: Заезжайте сразу после сделки! Новым собственникам остается вся мебель и бытовая техника, что существенно сэкономит ваше время и бюджет на переезд.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Надежный дом: Квартира расположена в новом доме, построенном по современным технологиям, что гарантирует высокий уровень комфорта и долговечности.&lt;/li&gt;&lt;/ul&gt;&lt;br /&gt;
-&lt;br /&gt;
-Идеальное расположение для семьи:&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Развитая инфраструктура: Дом находится в старом обжитом районе, где в шаговой доступности расположены магазины, многочисленные детские сады и школы – всё, что нужно для комфортной жизни с детьми.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Отличная транспортная доступность: Всего несколько минут пешком до МЦД Павшино, что обеспечивает быстрое и удобное сообщение с Москвой, будь то работа или досуг.&lt;/li&gt;&lt;/ul&gt;&lt;br /&gt;
-&lt;br /&gt;
-Полная юридическая чистота и безопасность сделки:&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Право собственности зарегистрировано в июле 2021 года на основании договора участия в долевом строительстве.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Квартира без обременений, без детских долей, 2 взрослых собственника – это гарантирует максимально простую и быструю сделку.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Свободная продажа.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Гарантия юридической чистоты сделки от федерального агентства недвижимости – ваше спокойствие превыше всего!&lt;/li&gt;&lt;/ul&gt;&lt;br /&gt;
-&lt;br /&gt;
-Не упустите шанс приобрести прекрасную квартиру в динамично развивающемся районе, где есть всё для комфортной и счастливой жизни вашей семьи!&lt;br /&gt;
-&lt;br /&gt;
-Звоните и записывайтесь на просмотр уже сегодня – возможно, это именно то, что вы искали!</description>
-        <param name="Общая площадь">53.6 м²</param>
-        <param name="Адрес">Заводская ул., 18, к 3</param>
       </offer>
     </offers>
   </shop>
