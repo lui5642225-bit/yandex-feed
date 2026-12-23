@@ -11,35 +11,6 @@
       <category id="1">Квартиры</category>
     </categories>
     <offers>
-      <offer id="66110152" available="true">
-        <name>4-к квартира, 219 м², Тимошкино д.</name>
-        <price>8500000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <url>https://yandex.ru</url>
-        <picture>https://files-p.topnlab.ru/f8ab1b692adc3cc046d73c2875c115100ee72dd6c29d46d4da5b4837c62ab4a3</picture>
-        <picture>https://files-p.topnlab.ru/30c4c8dbfdd39c72de33cfadd70ec3bb4708a92e05811f7f4fbb79c29140f49c</picture>
-        <picture>https://files-p.topnlab.ru/bfae19da66d09b367d8f392b6a18d94cd65c73dd240fee347905270722e7099a</picture>
-        <picture>https://files-p.topnlab.ru/b664ea588bff8ca54e20ba7027aa3fbe2b3b7c9d8c4604c949749d44fe30e9b5</picture>
-        <picture>https://files-p.topnlab.ru/964f6886327231ad7086a0bece2694b203864174bad0b96d4dc8eb8b84871448</picture>
-        <picture>https://files-p.topnlab.ru/abcecdd9a309c2d693ff08dce0c5df87eb427c8eb72688ece4f29a296e278484</picture>
-        <picture>https://files-p.topnlab.ru/fb642018b8eb40e7d826e2e75dfd62961fb98b83a4740f92c10bfcfa3e65297b</picture>
-        <picture>https://files-p.topnlab.ru/ef2629261352aa9d82aeb8f6ff55782934776856ffb265831a914839c16bd996</picture>
-        <picture>https://files-p.topnlab.ru/77561193620d52a895ffae36a0caa4c941188c7178537b5a2e5eccfa5e7b74a2</picture>
-        <picture>https://files-p.topnlab.ru/414248111916c6899ec5b77d15f86681e2bf0302291eeeaa1148a0f521ca1a88</picture>
-        <picture>https://files-p.topnlab.ru/aaec8bb0c8a4cf4e2a54cd9396a30d01a1efde93afee09be9c7e199e21e79ce0</picture>
-        <picture>https://files-p.topnlab.ru/2b878c2d3abb786c1a74bdeb55d33fa5b2eb885805735c3f110822a2e2caf10c</picture>
-        <picture>https://files-p.topnlab.ru/7ca16d51ffc11693c0fd042d863c0249369530cddfc19a82a52b5ffcfa596904</picture>
-        <picture>https://files-p.topnlab.ru/c92dff4348739c5286bcc4b35ee8c11f99389de04a5f5d505a87f742b8ca2b0d</picture>
-        <picture>https://files-p.topnlab.ru/21be970a5474db4601dc3ebf99acc24971841d1a8676f6130215c36be91c7126</picture>
-        <picture>https://files-p.topnlab.ru/83b760a42aa4cc5391f2b476cafcabcdf4dd3b0ae9bfc6aeaf4df62841e3e3b2</picture>
-        <picture>https://files-p.topnlab.ru/d741160f9e34588470d4309c8e8b3c97aaac4361d639c2268954637c5e8b284b</picture>
-        <description>. Продаю двухэтажный дом для круглогодичного проживания, 219кв.м на участке 6 соток в огороженном, охраняемом СНТ "Земля" вблизи д. Тимошкино Красногорского района Московской области, 20 км. от МКАД по Новорижскому и Ильинскому шоссе. Категория земли садоводство.&lt;br /&gt;
-Электричество есть, напряжение сети 220 В. Вода из колодца.&lt;br /&gt;
-Асфальтированный подъезд к СНТ, дорога к участку - асфальтовая крошка, зимой чистятся трактором, многие члены СНТ живут круглогодично, рядом деревня Тимошкино, магазин.&lt;br /&gt;
-1 км до реки Истра, в 10 минутах езды пляж на Москва река, 200 м до леса. Общественный транспорт от м. Тушинская, м. Молодежная, м. Крылатское, остановка в 5 минут пешком от СНТ. Остановка автобусного маршрута 34 до станции Павшино МЦД-2. Торг. Кадастровый номер участка 50:11:0050102:338.</description>
-        <param name="Общая площадь">219 м²</param>
-      </offer>
       <offer id="68106418" available="true">
         <name>2-к квартира, 50 м², Шубино д.</name>
         <price>900000</price>
@@ -113,6 +84,48 @@
 &lt;br /&gt;
 Этот дом — идеальное место для тех, кто ищет спокойствия и близости к природе, не теряя при этом доступа к необходимой инфраструктуре.</description>
         <param name="Общая площадь">47.1 м²</param>
+      </offer>
+      <offer id="132808461" available="true">
+        <name>Квартира,  м², ТСН Раздолье тер.</name>
+        <price>1200000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://yandex.ru</url>
+        <picture>https://files-p.topnlab.ru/3278e414e9b03e0ff5f5477bd9e5e1c095157498e500ac90960d766cb1180fbb</picture>
+        <picture>https://files-p.topnlab.ru/08f004c353221dfcd02bd592a910a6634785c4db50654535a74b93adc50041b2</picture>
+        <picture>https://files-p.topnlab.ru/2d9b1f0d1ff8f617b50ecdf675e7096301c4c03fd07ecbb11b772f6e586f6a98</picture>
+        <picture>https://files-p.topnlab.ru/c205b4917d93f439824f561125b27e24d555eb50e2c220e221434c0780a5b3a2</picture>
+        <picture>https://files-p.topnlab.ru/275f89ec88dc758b60d5965b77d50fdbc6b11944e17b1c92abf553e6804fe4e2</picture>
+        <picture>https://files-p.topnlab.ru/142c458888502d95353d3de1bb828ef9e1430d9860f000f4b36f25811c6c969a</picture>
+        <picture>https://files-p.topnlab.ru/18b0579712260a317b175cd596adfff1930c135afaa9a280cdadb17db29a469e</picture>
+        <picture>https://files-p.topnlab.ru/6407823668211e7bc3d6af9f9ef357dd7809db6a1b6ea99dc2d162a6daf03fb6</picture>
+        <picture>https://files-p.topnlab.ru/e6c81de55fb4f3b73010ea20811297ed744ea821a791409f6e0d71294b02893f</picture>
+        <picture>https://files-p.topnlab.ru/12e4a1b0d86b5e9bc73d1881a9b77439f0d29e1df0c13b11c48af2a249fd0353</picture>
+        <picture>https://files-p.topnlab.ru/a07071ba375555e7f6a426e64e632033250a886e2f9f84466ec923118318704a</picture>
+        <picture>https://files-p.topnlab.ru/62f49a35a8be9487bd5d0c0235e3426f7d3882d5355fe684b14f8da7eafadb2a</picture>
+        <picture>https://files-p.topnlab.ru/2266b2d2da9864195e278958101b35268dca7d09b0a6579f70c435c719ddc361</picture>
+        <picture>https://files-p.topnlab.ru/af8cf803858fb406c00e7db1f16c63b5f12d67554fb769285a269a3282aa6d5c</picture>
+        <picture>https://files-p.topnlab.ru/f6ea223ca12fe5f754f5cef3969b7093f91a0356d52276013f0cbdf7d8345713</picture>
+        <picture>https://files-p.topnlab.ru/70385e6c80444df4e0b1834e3da9d97a5a19160af1244056418bdc29c16baff7</picture>
+        <picture>https://files-p.topnlab.ru/7e3f1aa88db962271489619f5c2cda2f822ad9877045b29234bf8032441a5d51</picture>
+        <description>. Уникальный Участок Мечты в ТСН "Раздолье" – Ваш Оазис Природы и Комфорта!&lt;br /&gt;
+&lt;br /&gt;
+Продается просторный земельный участок площадью 17,89 соток (почти 18 соток) в живописном месте Клинского района Московской области, в обжитом товариществе собственников недвижимости "Раздолье", расположенном всего в 100 метрах к юго-западу от деревни Юрьевка.&lt;br /&gt;
+&lt;br /&gt;
+Забудьте о городской суете и погрузитесь в атмосферу спокойствия и гармонии с природой! Этот участок — идеальное место для строительства дома вашей мечты и создания семейного гнездышка.&lt;br /&gt;
+&lt;br /&gt;
+Что вас ждет:&lt;br /&gt;
+Идеальное расположение: ТСН "Раздолье" – это уже сформировавшийся поселок, где многие соседи проживают круглогодично. Подъездные пути до самого участка выполнены асфальтовой крошкой, обеспечивая комфортный доступ в любое время года.&lt;br /&gt;
+Собственный водоем: На территории поселка расположен ухоженный пруд с чистой водой, где водится рыба! Здесь оборудованы уютные зоны отдыха и пляжи со спусками в воду, включая мелководье для безопасного купания детей.&lt;br /&gt;
+Природное изобилие: Прямо за границей поселка начинается первозданный лес, богатый грибами и ягодами. Наслаждайтесь прогулками по лесным тропам и собирайте дары природы в шаговой доступности от вашего будущего дома.&lt;br /&gt;
+Коммуникации: электричество - по границе, водоснабжение - возможно устройство колодца или скважины, канализация - возможно устройство септика любой конструкции и объема под нужды будущего хозяина и его семьи, газификация поселка - в ближайшей перспективе, нынешние собственники оплачивали соответствующий взнос при приобретении участка у девелопера.&lt;br /&gt;
+Транспорт: Ближайшая автобусная остановка находится в деревне Юрьевка (ориентировочно 1,5-2 км), откуда регулярно ходят автобусы до города Клин (дорога занимает около 20-30 минут).&lt;br /&gt;
+Магазины: В деревне Юрьевка есть небольшой продуктовый магазин (примерно 1,5-2 км). Крупные сетевые супермаркеты («Пятёрочка», «Магнит») и хозяйственные магазины доступны в городе Клин (15-20 минут на автомобиле).&lt;br /&gt;
+&lt;br /&gt;
+Возможности для строительства и ипотеки:&lt;br /&gt;
+Категория земель – земли сельскохозяйственного назначения, вид разрешенного использования – под дачное строительство. Это позволяет официально построить индивидуальный жилой дом.&lt;br /&gt;
+Хорошие новости для семей с двумя и более несовершеннолетними детьми: данный земельный участок подходит для строительства жилого дома с использованием семейной ипотеки. Основные условия для оформления семейной ипотеки на строительство:&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Участок должен быть в собственности заемщика или приобретаться одновременно с ипотекой.&lt;/li&gt; &lt;br /&gt;
+&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Строительство дома должно осуществляться по договору подряда с юридическим лицом или индивидуальным предпринимателем, часто с использованием эскр</description>
       </offer>
       <offer id="133674286" available="true">
         <name>Квартира,  м², садоводческого некоммерческого товарищества Ворсинка тер.</name>
@@ -867,48 +880,6 @@ Sky Sputnik расположен рядом с Живописной бухтой
 &lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;От МЦД-2 «Пенягино» / ст. «Павшино»: автобус № 541, маршрутка № 41к, маршрутка № 30к (с пересадками или прямыми рейсами до остановок жилого ко</description>
         <param name="Общая площадь">99.8 м²</param>
         <param name="Адрес">Заповедная ул., 14</param>
-      </offer>
-      <offer id="132808461" available="true">
-        <name>Квартира,  м², ТСН Раздолье тер.</name>
-        <price>1200000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <url>https://yandex.ru</url>
-        <picture>https://files-p.topnlab.ru/3278e414e9b03e0ff5f5477bd9e5e1c095157498e500ac90960d766cb1180fbb</picture>
-        <picture>https://files-p.topnlab.ru/08f004c353221dfcd02bd592a910a6634785c4db50654535a74b93adc50041b2</picture>
-        <picture>https://files-p.topnlab.ru/2d9b1f0d1ff8f617b50ecdf675e7096301c4c03fd07ecbb11b772f6e586f6a98</picture>
-        <picture>https://files-p.topnlab.ru/c205b4917d93f439824f561125b27e24d555eb50e2c220e221434c0780a5b3a2</picture>
-        <picture>https://files-p.topnlab.ru/275f89ec88dc758b60d5965b77d50fdbc6b11944e17b1c92abf553e6804fe4e2</picture>
-        <picture>https://files-p.topnlab.ru/142c458888502d95353d3de1bb828ef9e1430d9860f000f4b36f25811c6c969a</picture>
-        <picture>https://files-p.topnlab.ru/18b0579712260a317b175cd596adfff1930c135afaa9a280cdadb17db29a469e</picture>
-        <picture>https://files-p.topnlab.ru/6407823668211e7bc3d6af9f9ef357dd7809db6a1b6ea99dc2d162a6daf03fb6</picture>
-        <picture>https://files-p.topnlab.ru/e6c81de55fb4f3b73010ea20811297ed744ea821a791409f6e0d71294b02893f</picture>
-        <picture>https://files-p.topnlab.ru/12e4a1b0d86b5e9bc73d1881a9b77439f0d29e1df0c13b11c48af2a249fd0353</picture>
-        <picture>https://files-p.topnlab.ru/a07071ba375555e7f6a426e64e632033250a886e2f9f84466ec923118318704a</picture>
-        <picture>https://files-p.topnlab.ru/62f49a35a8be9487bd5d0c0235e3426f7d3882d5355fe684b14f8da7eafadb2a</picture>
-        <picture>https://files-p.topnlab.ru/2266b2d2da9864195e278958101b35268dca7d09b0a6579f70c435c719ddc361</picture>
-        <picture>https://files-p.topnlab.ru/af8cf803858fb406c00e7db1f16c63b5f12d67554fb769285a269a3282aa6d5c</picture>
-        <picture>https://files-p.topnlab.ru/f6ea223ca12fe5f754f5cef3969b7093f91a0356d52276013f0cbdf7d8345713</picture>
-        <picture>https://files-p.topnlab.ru/70385e6c80444df4e0b1834e3da9d97a5a19160af1244056418bdc29c16baff7</picture>
-        <picture>https://files-p.topnlab.ru/7e3f1aa88db962271489619f5c2cda2f822ad9877045b29234bf8032441a5d51</picture>
-        <description>. Уникальный Участок Мечты в ТСН "Раздолье" – Ваш Оазис Природы и Комфорта!&lt;br /&gt;
-&lt;br /&gt;
-Продается просторный земельный участок площадью 17,89 соток (почти 18 соток) в живописном месте Клинского района Московской области, в обжитом товариществе собственников недвижимости "Раздолье", расположенном всего в 100 метрах к юго-западу от деревни Юрьевка.&lt;br /&gt;
-&lt;br /&gt;
-Забудьте о городской суете и погрузитесь в атмосферу спокойствия и гармонии с природой! Этот участок — идеальное место для строительства дома вашей мечты и создания семейного гнездышка.&lt;br /&gt;
-&lt;br /&gt;
-Что вас ждет:&lt;br /&gt;
-Идеальное расположение: ТСН "Раздолье" – это уже сформировавшийся поселок, где многие соседи проживают круглогодично. Подъездные пути до самого участка выполнены асфальтовой крошкой, обеспечивая комфортный доступ в любое время года.&lt;br /&gt;
-Собственный водоем: На территории поселка расположен ухоженный пруд с чистой водой, где водится рыба! Здесь оборудованы уютные зоны отдыха и пляжи со спусками в воду, включая мелководье для безопасного купания детей.&lt;br /&gt;
-Природное изобилие: Прямо за границей поселка начинается первозданный лес, богатый грибами и ягодами. Наслаждайтесь прогулками по лесным тропам и собирайте дары природы в шаговой доступности от вашего будущего дома.&lt;br /&gt;
-Коммуникации: электричество - по границе, водоснабжение - возможно устройство колодца или скважины, канализация - возможно устройство септика любой конструкции и объема под нужды будущего хозяина и его семьи, газификация поселка - в ближайшей перспективе, нынешние собственники оплачивали соответствующий взнос при приобретении участка у девелопера.&lt;br /&gt;
-Транспорт: Ближайшая автобусная остановка находится в деревне Юрьевка (ориентировочно 1,5-2 км), откуда регулярно ходят автобусы до города Клин (дорога занимает около 20-30 минут).&lt;br /&gt;
-Магазины: В деревне Юрьевка есть небольшой продуктовый магазин (примерно 1,5-2 км). Крупные сетевые супермаркеты («Пятёрочка», «Магнит») и хозяйственные магазины доступны в городе Клин (15-20 минут на автомобиле).&lt;br /&gt;
-&lt;br /&gt;
-Возможности для строительства и ипотеки:&lt;br /&gt;
-Категория земель – земли сельскохозяйственного назначения, вид разрешенного использования – под дачное строительство. Это позволяет официально построить индивидуальный жилой дом.&lt;br /&gt;
-Хорошие новости для семей с двумя и более несовершеннолетними детьми: данный земельный участок подходит для строительства жилого дома с использованием семейной ипотеки. Основные условия для оформления семейной ипотеки на строительство:&lt;ul&gt;&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Участок должен быть в собственности заемщика или приобретаться одновременно с ипотекой.&lt;/li&gt; &lt;br /&gt;
-&lt;li data-list="bullet"&gt;&lt;span class="ql-ui" contenteditable="false"&gt;&lt;/span&gt;Строительство дома должно осуществляться по договору подряда с юридическим лицом или индивидуальным предпринимателем, часто с использованием эскр</description>
       </offer>
       <offer id="145635040" available="true">
         <name>Квартира, 3.5 м², Красногорск г.</name>
